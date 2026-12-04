@@ -60,6 +60,20 @@
         .empty { color: #a5afb5; }
         .empty-state { padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
         .error { color: #a52a2a !important; }
+        .reader-overlay { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(18, 30, 25, .72); }
+        .reader-overlay[hidden] { display: none; }
+        .reader-dialog { width: min(100%, 440px); max-height: 90vh; overflow-y: auto; padding: 24px; background: var(--surface); border-radius: 8px; box-shadow: 0 16px 48px rgba(0, 0, 0, .28); }
+        .reader-dialog h2 { margin: 0 0 8px; color: var(--green); font-size: 1.3rem; }
+        .reader-dialog p { color: var(--muted); line-height: 1.5; }
+        .reader-dialog label { display: block; margin: 16px 0 6px; font-weight: 600; }
+        .reader-dialog input, .reader-dialog select { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 5px; background: #fff; color: var(--ink); font: inherit; }
+        .reader-dialog button { border: 0; border-radius: 5px; padding: 10px 12px; background: var(--green); color: #fff; font: inherit; cursor: pointer; }
+        .reader-dialog button:disabled { opacity: .6; cursor: wait; }
+        .reader-actions { display: flex; gap: 8px; margin-top: 16px; }
+        .reader-actions button { flex: 1; }
+        .reader-secondary { width: 100%; margin-top: 12px; border: 1px solid var(--line) !important; background: #fff !important; color: var(--green) !important; }
+        #readerMessage { min-height: 1.3em; margin: 10px 0 0; font-size: .88rem; }
+        #readerStatus { margin: 0; color: #e0eee6; font-size: .85rem; }
 
         @media (max-width: 620px) {
             .header-row { align-items: flex-start; flex-direction: column; }
@@ -72,6 +86,7 @@
             body { background: #fff; }
             header { padding: 0 0 12px; background: #fff; color: #111; }
             .subtitle { color: #444; }
+            #readerStatus { color: #444; }
             .actions { display: none; }
             main { max-width: none; padding: 8px 0; }
             #status { display: none; }
@@ -81,6 +96,7 @@
             table { min-width: 0; font-size: 7pt; }
             th, td { padding: 3px 2px; }
             th:first-child, td:first-child { min-width: 85px; }
+            .reader-overlay { display: none !important; }
         }
     </style>
 </head>
@@ -90,6 +106,7 @@
             <div>
                 <h1>Planning des dimanches</h1>
                 <p class="subtitle">Consultation uniquement · 09h00 à 12h00</p>
+                <p id="readerStatus" aria-live="polite"></p>
             </div>
             <nav class="actions" aria-label="Actions">
                 <a href="index.html">Planning complet</a>
@@ -101,7 +118,269 @@
         <p id="status" role="status">Chargement du planning…</p>
         <div id="sundays"></div>
     </main>
+    <div id="readerOverlay" class="reader-overlay">
+        <section class="reader-dialog" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+            <h2 id="readerTitle">Qui consulte le planning ?</h2>
+            <p>Choisissez votre prénom pour accéder au planning des dimanches.</p>
+            <label for="readerSelect">Votre prénom</label>
+            <select id="readerSelect">
+                <option value="">Choisir un prénom</option>
+            </select>
+            <div class="reader-actions">
+                <button id="readerContinue" type="button" disabled>Continuer</button>
+            </div>
+            <button id="showAddReader" class="reader-secondary" type="button">Ajouter un prénom (administrateur)</button>
+            <button id="showDeleteReader" class="reader-secondary" type="button">Supprimer un prénom (administrateur)</button>
+            <form id="addReaderForm" hidden>
+                <label for="newReaderName">Nouveau prénom</label>
+                <input id="newReaderName" type="text" maxlength="50" autocomplete="off" required>
+                <label for="adminPassword">Mot de passe administrateur</label>
+                <input id="adminPassword" type="password" autocomplete="current-password" required>
+                <div class="reader-actions">
+                    <button id="saveReader" type="submit">Valider et partager</button>
+                    <button id="cancelAddReader" type="button" class="reader-secondary">Annuler</button>
+                </div>
+            </form>
+            <form id="deleteReaderForm" hidden>
+                <label for="deleteReaderName">Prénom à supprimer</label>
+                <select id="deleteReaderName" required>
+                    <option value="">Choisir un prénom</option>
+                </select>
+                <label for="deleteAdminPassword">Mot de passe administrateur</label>
+                <input id="deleteAdminPassword" type="password" autocomplete="current-password" required>
+                <div class="reader-actions">
+                    <button id="confirmDeleteReader" type="submit">Valider la suppression</button>
+                    <button id="cancelDeleteReader" type="button" class="reader-secondary">Annuler</button>
+                </div>
+            </form>
+            <p id="readerMessage" role="status" aria-live="polite"></p>
+        </section>
+    </div>
     <script>
+        const defaultReaderNames = ['Yann', 'Sarah', 'Madjid', 'Antoine', 'Stéphane', 'Dominique', 'Claude', 'Carole', 'Jacky'];
+        let readerNames = [...defaultReaderNames];
+
+        function normalizeReaderNames(names) {
+            const uniqueNames = new Map();
+            (Array.isArray(names) ? names : defaultReaderNames).forEach(name => {
+                if (typeof name !== 'string') return;
+                const cleanName = name.trim();
+                if (cleanName && !uniqueNames.has(cleanName.toLocaleLowerCase('fr-FR'))) {
+                    uniqueNames.set(cleanName.toLocaleLowerCase('fr-FR'), cleanName);
+                }
+            });
+            return [...uniqueNames.values()];
+        }
+
+        function updateReaderOptions(names) {
+            readerNames = normalizeReaderNames(names);
+            const select = document.getElementById('readerSelect');
+            select.replaceChildren(new Option('Choisir un prénom', ''));
+            readerNames.forEach(name => select.add(new Option(name, name)));
+
+            const deleteSelect = document.getElementById('deleteReaderName');
+            deleteSelect.replaceChildren(new Option('Choisir un prénom', ''));
+            readerNames.forEach(name => deleteSelect.add(new Option(name, name)));
+        }
+
+        updateReaderOptions(defaultReaderNames);
+
+        document.getElementById('readerContinue').addEventListener('click', () => {
+            const readerName = document.getElementById('readerSelect').value;
+            if (!readerName) return;
+            document.getElementById('readerStatus').textContent = `Lecture en cours : ${readerName}`;
+            document.getElementById('readerOverlay').hidden = true;
+        });
+
+        document.getElementById('readerSelect').addEventListener('change', event => {
+            document.getElementById('readerContinue').disabled = !event.target.value;
+        });
+
+        document.getElementById('showAddReader').addEventListener('click', () => {
+            document.getElementById('deleteReaderForm').hidden = true;
+            document.getElementById('addReaderForm').hidden = false;
+            document.getElementById('newReaderName').focus();
+        });
+
+        document.getElementById('showDeleteReader').addEventListener('click', () => {
+            document.getElementById('addReaderForm').hidden = true;
+            document.getElementById('deleteReaderForm').hidden = false;
+            document.getElementById('deleteReaderName').focus();
+        });
+
+        document.getElementById('cancelAddReader').addEventListener('click', () => {
+            const form = document.getElementById('addReaderForm');
+            form.reset();
+            form.hidden = true;
+            document.getElementById('readerMessage').textContent = '';
+        });
+
+        document.getElementById('cancelDeleteReader').addEventListener('click', () => {
+            const form = document.getElementById('deleteReaderForm');
+            form.reset();
+            form.hidden = true;
+            document.getElementById('readerMessage').textContent = '';
+        });
+
+        document.getElementById('addReaderForm').addEventListener('submit', async event => {
+            event.preventDefault();
+            const nameInput = document.getElementById('newReaderName');
+            const passwordInput = document.getElementById('adminPassword');
+            const message = document.getElementById('readerMessage');
+            const saveButton = document.getElementById('saveReader');
+            const newName = nameInput.value.trim();
+
+            if (passwordInput.value !== 'USGmusculation') {
+                message.textContent = 'Mot de passe incorrect.';
+                passwordInput.focus();
+                return;
+            }
+            if (!newName) {
+                message.textContent = 'Saisissez un prénom.';
+                nameInput.focus();
+                return;
+            }
+            if (readerNames.some(name => name.toLocaleLowerCase('fr-FR') === newName.toLocaleLowerCase('fr-FR'))) {
+                message.textContent = 'Ce prénom figure déjà dans la liste.';
+                nameInput.focus();
+                return;
+            }
+
+            saveButton.disabled = true;
+            message.textContent = 'Enregistrement de la liste partagée sur GitHub…';
+            try {
+                const updatedNames = await saveSharedReaderNames(
+                    names => names.some(name => name.toLocaleLowerCase('fr-FR') === newName.toLocaleLowerCase('fr-FR'))
+                        ? names
+                        : [...names, newName],
+                    'Ajout d’un prénom à la liste des lecteurs'
+                );
+                updateReaderOptions(updatedNames);
+                document.getElementById('readerSelect').value = newName;
+                document.getElementById('readerContinue').disabled = false;
+                document.getElementById('readerStatus').textContent = `Lecture en cours : ${newName}`;
+                document.getElementById('readerOverlay').hidden = true;
+                document.getElementById('addReaderForm').reset();
+                message.textContent = '';
+            } catch (error) {
+                message.textContent = error.message;
+            } finally {
+                saveButton.disabled = false;
+            }
+        });
+
+        document.getElementById('deleteReaderForm').addEventListener('submit', async event => {
+            event.preventDefault();
+            const nameToDelete = document.getElementById('deleteReaderName').value;
+            const passwordInput = document.getElementById('deleteAdminPassword');
+            const message = document.getElementById('readerMessage');
+            const deleteButton = document.getElementById('confirmDeleteReader');
+
+            if (passwordInput.value !== 'USGmusculation') {
+                message.textContent = 'Mot de passe incorrect.';
+                passwordInput.focus();
+                return;
+            }
+            if (!nameToDelete) {
+                message.textContent = 'Choisissez le prénom à supprimer.';
+                document.getElementById('deleteReaderName').focus();
+                return;
+            }
+
+            deleteButton.disabled = true;
+            message.textContent = 'Enregistrement de la suppression sur GitHub…';
+            try {
+                const updatedNames = await saveSharedReaderNames(names => {
+                    const remainingNames = names.filter(name => name.toLocaleLowerCase('fr-FR') !== nameToDelete.toLocaleLowerCase('fr-FR'));
+                    if (remainingNames.length === names.length) {
+                        throw new Error('Ce prénom ne figure plus dans la liste partagée. Actualisez la page puis réessayez.');
+                    }
+                    if (!remainingNames.length) {
+                        throw new Error('La liste doit conserver au moins un prénom.');
+                    }
+                    return remainingNames;
+                }, 'Suppression d’un prénom de la liste des lecteurs');
+                updateReaderOptions(updatedNames);
+                document.getElementById('deleteReaderForm').reset();
+                document.getElementById('deleteReaderForm').hidden = true;
+                message.textContent = `Le prénom « ${nameToDelete} » a été supprimé de la liste partagée.`;
+            } catch (error) {
+                message.textContent = error.message;
+            } finally {
+                deleteButton.disabled = false;
+            }
+        });
+
+        function encodeBase64Utf8(value) {
+            const bytes = new TextEncoder().encode(value);
+            let binary = '';
+            const chunkSize = 0x8000;
+            for (let offset = 0; offset < bytes.length; offset += chunkSize) {
+                binary += String.fromCharCode(...bytes.subarray(offset, offset + chunkSize));
+            }
+            return btoa(binary);
+        }
+
+        function decodeBase64Utf8(value) {
+            const binary = atob(value.replace(/\s/g, ''));
+            return new TextDecoder().decode(Uint8Array.from(binary, character => character.charCodeAt(0)));
+        }
+
+        async function saveSharedReaderNames(updateNames, commitMessage) {
+            let savedConfig = {};
+            try {
+                savedConfig = JSON.parse(localStorage.getItem('github_upload_config') || '{}');
+            } catch (error) {
+                throw new Error('La configuration GitHub enregistrée est illisible. Configurez-la depuis le planning complet.');
+            }
+
+            const owner = savedConfig.owner || 'presidentusgmusculation';
+            const repo = savedConfig.repo || 'planning-coach';
+            const branch = savedConfig.branch || 'main';
+            const token = sessionStorage.getItem('github_pat') || window.prompt('Jeton d’accès personnel GitHub requis pour partager la liste :');
+            if (!token) throw new Error('Publication annulée : aucun jeton GitHub fourni.');
+
+            const apiUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/data/planning.json`;
+            const headers = {
+                Accept: 'application/vnd.github+json',
+                Authorization: `Bearer ${token}`,
+                'X-GitHub-Api-Version': '2022-11-28'
+            };
+            const fileResponse = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+            if (!fileResponse.ok) {
+                throw new Error(`Lecture du planning sur GitHub impossible (${fileResponse.status}). Vérifiez le dépôt et les droits du jeton.`);
+            }
+
+            const file = await fileResponse.json();
+            if (!file.content || !file.sha) throw new Error('Le fichier planning.json publié sur GitHub est incomplet.');
+            let planning;
+            try {
+                planning = JSON.parse(decodeBase64Utf8(file.content));
+            } catch (error) {
+                throw new Error('Le fichier planning.json publié sur GitHub est illisible.');
+            }
+            if (!planning || typeof planning !== 'object' || Array.isArray(planning)) {
+                throw new Error('Le fichier planning.json publié sur GitHub ne contient pas un objet valide.');
+            }
+            const sharedNames = updateNames(normalizeReaderNames(planning.readerNames));
+            planning.readerNames = sharedNames;
+
+            const updateResponse = await fetch(apiUrl, {
+                method: 'PUT',
+                headers: { ...headers, 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    message: commitMessage,
+                    content: encodeBase64Utf8(JSON.stringify(planning, null, 2)),
+                    sha: file.sha,
+                    branch
+                })
+            });
+            if (!updateResponse.ok) {
+                throw new Error(`Enregistrement sur GitHub impossible (${updateResponse.status}). Vérifiez les droits du jeton puis réessayez.`);
+            }
+            return sharedNames;
+        }
+
         const timeSlots = Array.from({ length: 12 }, (_, index) => {
             const minutes = 9 * 60 + index * 15;
             return `${String(Math.floor(minutes / 60)).padStart(2, '0')}h${String(minutes % 60).padStart(2, '0')}`;
@@ -199,6 +478,7 @@
                 });
                 if (!response.ok) throw new Error(`Chargement impossible (${response.status}).`);
                 const planning = await response.json();
+                updateReaderOptions(planning.readerNames);
                 renderSundays(planning);
                 status.textContent = planning.exportDate
                     ? `Dernier planning publié : ${new Date(planning.exportDate).toLocaleString('fr-FR')}`
