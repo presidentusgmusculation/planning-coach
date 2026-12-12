@@ -65217,1244 +65217,1898 @@
     },
     "2027-01-18": {
       "Lundi": {
-        "08h00": {},
-        "08h15": {},
+        "08h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "08h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
         "08h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
-        "20h00": {},
-        "20h15": {},
-        "20h30": {},
-        "20h45": {}
+        "20h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h30": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h45": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        }
       },
       "Mardi": {
-        "08h00": {},
-        "08h15": {},
+        "08h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "08h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
         "08h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
-        "20h00": {},
-        "20h15": {},
-        "20h30": {},
-        "20h45": {}
+        "20h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h30": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h45": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        }
       },
       "Mercredi": {
         "12h00": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h00": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
           "Madjid": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h00": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h15": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h30": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h45": {
-          "Madjid": {
+          "Maxime": {
             "type": "work"
           },
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "20h00": {
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "20h15": {
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "20h30": {
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "20h45": {
-          "Maxime": {
-            "type": "repos"
+          "Bruno": {
+            "type": "maladie"
           }
         }
       },
       "Jeudi": {
-        "08h00": {},
-        "08h15": {},
+        "08h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "08h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
         "08h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
-        "20h00": {},
-        "20h15": {},
-        "20h30": {},
-        "20h45": {},
+        "20h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h30": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h45": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
         "14h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         }
       },
       "Vendredi": {
-        "08h00": {},
-        "08h15": {},
+        "08h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "08h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
         "08h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
           "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h00": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
-          "Maxime": {
+          "Madjid": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "18h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h00": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h15": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h30": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "19h45": {
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
-        "20h00": {},
-        "20h15": {},
-        "20h30": {},
-        "20h45": {}
+        "20h00": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h15": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h30": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        },
+        "20h45": {
+          "Bruno": {
+            "type": "maladie"
+          }
+        }
       },
       "Samedi": {
         "08h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h30": {
@@ -66463,6 +67117,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "08h45": {
@@ -66471,6 +67128,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h00": {
@@ -66479,6 +67139,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
@@ -66487,6 +67150,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
@@ -66495,6 +67161,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
@@ -66503,6 +67172,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
@@ -66511,6 +67183,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
@@ -66519,6 +67194,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
@@ -66527,6 +67205,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
@@ -66535,6 +67216,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
@@ -66543,6 +67227,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
@@ -66551,6 +67238,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
@@ -66559,6 +67249,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
@@ -66567,6 +67260,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h00": {
@@ -66575,6 +67271,9 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h15": {
@@ -66583,116 +67282,185 @@
           },
           "Maxime": {
             "type": "work"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "12h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "13h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "14h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "15h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "16h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h00": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h15": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h30": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "17h45": {
           "Madjid": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         }
       },
@@ -66703,6 +67471,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h15": {
@@ -66711,6 +67482,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h30": {
@@ -66719,6 +67493,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "09h45": {
@@ -66727,6 +67504,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h00": {
@@ -66735,6 +67515,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h15": {
@@ -66743,6 +67526,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h30": {
@@ -66751,6 +67537,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "10h45": {
@@ -66759,6 +67548,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h00": {
@@ -66767,6 +67559,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h15": {
@@ -66775,6 +67570,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h30": {
@@ -66783,6 +67581,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         },
         "11h45": {
@@ -66791,6 +67592,9 @@
           },
           "Maxime": {
             "type": "repos"
+          },
+          "Bruno": {
+            "type": "maladie"
           }
         }
       }
@@ -66885,5 +67689,5 @@
       "colorClass": "extra"
     }
   ],
-  "exportDate": "2026-12-12T10:11:15.645Z"
+  "exportDate": "2026-12-12T10:14:38.925Z"
 }
